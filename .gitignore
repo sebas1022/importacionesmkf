@@ -1,0 +1,24 @@
+# Backups locales (pesados)
+/db-backup/
+*.sql
+*.sql.gz
+
+# WordPress: medios y generados
+/app/wp-content/uploads/
+/app/wp-content/cache/
+/app/wp-content/upgrade/
+/app/wp-content/debug.log
+/app/wp-content/backups/
+/app/wp-content/ai1wm-backups/
+*.wpress
+
+*.log
+.env
+.env.*
+
+node_modules/
+
+.DS_Store
+.idea/
+.vscode/
+*.swp
